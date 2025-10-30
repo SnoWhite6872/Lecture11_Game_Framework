@@ -2,8 +2,9 @@ from pico2d import *
 from boy import Boy
 from grass import Grass
 import game_world
+import game_framework
+import title_mode
 
-running = True
 
 def handle_events():
     global running
@@ -11,9 +12,9 @@ def handle_events():
     event_list = get_events()
     for event in event_list:
         if event.type == SDL_QUIT:
-            running = False
+            game_framework.quit()
         elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
-            running = False
+            game_framework.change_mode(title_mode)
         else:
             boy.handle_event(event)
 
@@ -39,12 +40,3 @@ def finish():
     pass
 
 
-open_canvas()
-init()
-while running:
-    handle_events()
-    update()
-    draw()
-    delay(0.01)
-finish()
-close_canvas()
