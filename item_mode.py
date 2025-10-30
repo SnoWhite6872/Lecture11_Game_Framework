@@ -1,15 +1,21 @@
 from pico2d import *
 import game_framework
-
+from boy import Boy
+from pannel import Pannel
+import game_world
 
 
 def init():
+    global pannel
 
+    pannel = Pannel()
+    game_world.add_object(pannel, 2)
     pass
 
 def finish():
-    global image
-    del image
+    game_world.remove_object(pannel)
+    global pannel
+    del pannel
 
 def update():
 
