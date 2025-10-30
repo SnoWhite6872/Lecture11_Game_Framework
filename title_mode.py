@@ -34,3 +34,8 @@ def handle_events():
         elif event.type == SDL_KEYDOWN and event.key == SDLK_SPACE:
             game_framework.change_mode(play_mode)
     pass
+
+def pause():
+    pass
+def resume():
+    pass

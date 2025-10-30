@@ -153,6 +153,6 @@ class Boy:
         if self.item == 'Ball':
             ball = Ball(self.x, self.y, self.face_dir*10)
             game_world.add_object(ball, 1)
-        elif self.item == 'Big Ball':
+        elif self.item == 'Big_Ball':
             ball = BigBall(self.x, self.y, self.face_dir*10)
             game_world.add_object(ball, 1)

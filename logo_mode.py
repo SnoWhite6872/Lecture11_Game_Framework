@@ -31,3 +31,8 @@ def handle_events():
     event_list = get_events() #버퍼로부터 모든 입력을 갖고 온다.
 
     pass
+
+def pause():
+    pass
+def resume():
+    pass
