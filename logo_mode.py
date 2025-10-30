@@ -1,5 +1,6 @@
 from pico2d import *
 import game_framework
+import title_mode
 
 image = None
 logo_start_time = 0
@@ -15,8 +16,9 @@ def finish():
     del image
 
 def update():
+
     if get_time() - logo_start_time > 2.0:
-        game_framework.quit()
+        game_framework.change_mode(title_mode)
 
 
 def draw():
