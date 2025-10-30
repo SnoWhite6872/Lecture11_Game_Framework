@@ -1,3 +1,5 @@
+from pico2d import clear_canvas
+
 running = None
 stack = None
 
@@ -54,3 +56,4 @@ def run(start_mode):
     while (len(stack) > 0):
         stack[-1].finish()
         stack.pop()
+

@@ -36,6 +36,8 @@ def draw():
     clear_canvas()
     game_world.render()
     update_canvas()
+
+
 def finish():
     game_world.clear()
     pass
