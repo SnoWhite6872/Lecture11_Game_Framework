@@ -18,14 +18,12 @@ def finish():
     del pannel
 
 def update():
-
-    if get_time() - logo_start_time > 2.0:
-        game_framework.change_mode(title_mode)
+    game_world.update()  #아이템 모드에서는 플레이 모드가 유지 되어야 한다.
 
 
 def draw():
     clear_canvas()
-    image.draw(400, 300)
+    game_world.render()
     update_canvas()
     pass
 

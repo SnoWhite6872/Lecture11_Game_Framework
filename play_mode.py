@@ -1,4 +1,6 @@
 from pico2d import *
+
+import item_mode
 from boy import Boy
 from grass import Grass
 import game_world
@@ -15,6 +17,8 @@ def handle_events():
             game_framework.quit()
         elif event.type == SDL_KEYDOWN and event.key == SDLK_ESCAPE:
             game_framework.change_mode(title_mode)
+        elif event.type == SDL_KEYDOWN and event.key == SDLK_i:
+            game_framework.change_mode(item_mode)
         else:
             boy.handle_event(event)
 
