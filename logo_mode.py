@@ -1,14 +1,12 @@
 from pico2d import *
-
+import game_framework
 
 image = None
-running = True
 logo_start_time = 0
 
 def init():
-    global image, running, logo_start_time
+    global image, logo_start_time
     image = load_image('tuk_credit.png')
-    running = True
     logo_start_time = get_time()
     pass
 
@@ -17,9 +15,8 @@ def finish():
     del image
 
 def update():
-    global running
     if get_time() - logo_start_time > 2.0:
-        running = False
+        game_framework.quit()
 
 
 def draw():
